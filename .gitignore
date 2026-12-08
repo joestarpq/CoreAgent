@@ -1,0 +1,15 @@
+# Tài liệu không đưa lên git
+docs/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.import_linter_cache/
+*.egg-info/
+build/
+dist/
+
+# Bí mật
+.env
